@@ -1,28 +1,63 @@
 {
- "month": "2026-10",
- "month_name": "October 2026",
- "built": "05 Nov 2026",
- "spend": 308.96,
- "leads": 44,
- "cpl": 7.02,
+ "month": "2026-11",
+ "month_name": "November 2026",
+ "built": "30 Nov 2026",
+ "spend": 228.46,
+ "leads": 37,
+ "cpl": 6.17,
  "benchmark": 18.5,
  "won_this_month": 0,
  "won_total": 19492.0,
- "reach_per_post": 108,
- "prev_reach_per_post": 140,
- "prev_month_name": "September 2026",
- "posts": 19,
- "reach_total": 2046,
- "prev_reach_total": 2528,
- "projection": 2046,
- "projection_month": "2026-11",
+ "reach_per_post": 70,
+ "prev_reach_per_post": 110,
+ "prev_month_name": "October 2026",
+ "posts": 17,
+ "reach_total": 1187,
+ "prev_reach_total": 2097,
+ "projection": 1160,
+ "projection_month": "2026-12",
  "projection_verdict": "level with",
  "ask": "Drop the intent question altogether",
  "ask_status": "needs a decision from Sean",
+ "ask_default": null,
+ "ask_by": null,
+ "plan_state": "final",
+ "priorities": [
+  {
+   "text": "Fix the follow-up first: every new lead called within 24 hours, then the booking sequence. No change to ads until leads reach a call.",
+   "owner": "Rodney",
+   "by": "",
+   "impact": "Leads reaching a call: 0% now, 30% target"
+  },
+  {
+   "text": "Keep \u201cThe objection\u201d as the lead ad and test three new hooks on it.",
+   "owner": "Marina",
+   "by": "",
+   "impact": "Cost per lead under $6"
+  },
+  {
+   "text": "Shift the mix toward feed posts.",
+   "owner": "Valerie",
+   "by": "",
+   "impact": "Reach per post back above 110"
+  },
+  {
+   "text": "Hold the posting volume and test a new format or day instead.",
+   "owner": "Valerie",
+   "by": "",
+   "impact": ""
+  },
+  {
+   "text": "Keep the long-form cadence. More in the shape of \u201cMY ATTORNEY STOLE MY MORTGAGE MONEY | Yes, you read that right. \ud83d\udea9\u201d.",
+   "owner": "Marissa",
+   "by": "",
+   "impact": ""
+  }
+ ],
  "team_notes": 0,
  "sean_url": "https://skles.moovecreating.com/review-sean.html",
  "team_url": "https://skles.moovecreating.com/review-team.html",
- "slides": 10,
+ "slides": 13,
  "sean_slides": 8,
- "team_slides": 20
+ "team_slides": 18
 }
