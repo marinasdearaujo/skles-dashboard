@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read-only Stripe key</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Poppins:wght@400;500;600&display=swap">
+<style>
+:root{--paper:#F6F4EE;--card:#FFFDF8;--ink:#15192A;--ink2:#565B6E;--ink3:#8C8F9D;
+--navy:#112250;--tan:#E0C58F;--tan2:#8A672C;--line:#E6E3DC;--good:#1C7A58}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15.5px/1.6 Poppins,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding-block:30px 72px;padding-left:18px;padding-right:18px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan2);font-weight:600;margin:0}
+h1{font:900 32px/1.18 Merriweather,Georgia,serif;margin:.25em 0 .3em;text-wrap:balance}
+.sub{color:var(--ink2);margin:0 0 8px}
+.who{background:#FBF1DA;border:1px solid var(--tan);border-radius:12px;padding:13px 16px;
+  margin:22px 0 28px;font-size:14.5px}
+.who b{color:var(--navy)}
+h2{font:900 19px/1.3 Merriweather,Georgia,serif;margin:32px 0 10px}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);
+  border-radius:13px;padding:15px 17px 14px 52px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:15px;width:24px;height:24px;
+  border-radius:50%;background:var(--navy);color:#fff;font-size:12.5px;font-weight:600;
+  display:grid;place-items:center}
+ol.steps p{margin:0 0 6px}
+ol.steps p:last-child{margin:0}
+ol.steps .note{font-size:13.5px;color:var(--ink2)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;
+  background:#EFECE3;border-radius:5px;padding:1px 6px}
+a{color:var(--navy)}
+table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:14.5px}
+th{text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink3);font-weight:600;padding:0 0 7px;border-bottom:1px solid var(--line)}
+td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.r{color:var(--good);font-weight:600;white-space:nowrap;width:70px}
+.foot{margin-top:34px;color:var(--ink3);font-size:13px}
+</style></head><body><div class="wrap">
+
+<p class="eyebrow">Skills Up &middot; one setup step</p>
+<h1>A read-only Stripe key</h1>
+<p class="sub">So the $8.99 enrolments show up in the monthly report without anyone signing in to Stripe.</p>
+
+<div class="who"><b>Demond can do this in about five minutes.</b> It needs someone with admin access
+to the Skills Up Stripe account. The key only reads, it can never move money or change anything,
+and it can be deleted from the same screen at any time.</div>
+
+<h2>The steps</h2>
+<ol class="steps">
+  <li>
+    <p>Sign in to Stripe and open <a href="https://dashboard.stripe.com/apikeys" target="_blank" rel="noopener">dashboard.stripe.com/apikeys</a>.</p>
+    <p class="note">That is the API keys page. In the newer dashboard the same page sits under Developers, or under Workbench, then API keys.</p>
+  </li>
+  <li>
+    <p>Check the account is in <b>live mode</b>, not test mode or a sandbox.</p>
+    <p class="note">Test mode returns no real enrolments, so a test key would report zero every month.</p>
+  </li>
+  <li>
+    <p>Under <b>Restricted keys</b>, click <b>Create restricted key</b>.</p>
+    <p class="note">Not the standard secret key. Restricted is the one that can be limited to reading.</p>
+  </li>
+  <li>
+    <p>Name it <code>SKLES reporting (read only)</code> and set these permissions to Read. Leave everything else as None.</p>
+    <table>
+      <tr><th>Permission</th><th>Resource</th></tr>
+      <tr><td class="r">Read</td><td>Charges</td></tr>
+      <tr><td class="r">Read</td><td>Customers</td></tr>
+      <tr><td class="r">Read</td><td>Subscriptions</td></tr>
+      <tr><td class="r">Read</td><td>Invoices</td></tr>
+      <tr><td class="r">Read</td><td>Products and Prices</td></tr>
+    </table>
+  </li>
+  <li>
+    <p>Create the key, then click <b>Reveal</b> and copy it. It starts with <code>rk_live_</code>.</p>
+    <p class="note">Stripe shows the full key once. If it is closed before copying, roll it on the same page and copy the new one.</p>
+  </li>
+  <li>
+    <p>Send it to Marina in a direct message rather than a group thread, and it goes straight into our vault.</p>
+    <p class="note">A read-only key cannot take a payment or issue a refund, but it can read customer records, so it is treated like any other credential.</p>
+  </li>
+</ol>
+
+<h2>What it is used for</h2>
+<p>One daily read of payments and subscriptions, joined to the leads already tracked in Meta and
+GetResponse. That is what puts the $8.99 and $1,999 enrolments into the monthly report instead of
+leaving revenue blank. Nothing is written back to Stripe, ever.</p>
+
+<h2>To turn it off</h2>
+<p>Same page, find <code>SKLES reporting (read only)</code> in the restricted keys list, and delete it.
+Reporting stops at the next run and nothing else in the account is affected.</p>
+
+<p class="foot">Skills Up &middot; prepared by Marina, December 2026.</p>
+
+</div></body></html>
