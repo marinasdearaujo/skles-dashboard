@@ -17,7 +17,7 @@
  "projection": 1160,
  "projection_month": "2026-12",
  "projection_verdict": "level with",
- "ask": "Confirm where the $8.99 enrolments are recorded, and give us a way to read them",
+ "ask": "Confirm how the $8.99 enrolments are recorded, and give us a way to read them",
  "ask_status": null,
  "ask_default": "every report will keep showing revenue from HubSpot alone, and the $8.99 enrolments will stay invisible",
  "ask_by": "Dec 12",
