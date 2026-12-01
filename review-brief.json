@@ -27,37 +27,43 @@
    "text": "Put every Fast Track lead into the email cycle: set day of cycle on create, then add the 80 already on the list, starting with the 42 who said within 3 months.",
    "owner": "Marina",
    "by": "Dec 3",
-   "impact": "80 leads reach the sequence, against 0 today"
+   "impact": "80 leads reach the sequence, against 0 today",
+   "why": "Contacts added to a GetResponse list through the API arrive with no cycle day, which leaves them on the list and outside the autoresponder. All 80 carry null, so the five approved emails have never sent."
   },
   {
    "text": "Re-add the 11 paid leads that never reached GetResponse and fix the Meta handoff that dropped them.",
    "owner": "Marina",
    "by": "Dec 5",
-   "impact": "No paid lead lost at the handoff"
+   "impact": "No paid lead lost at the handoff",
+   "why": "11 of the 91 leads we paid for exist in Meta and not in GetResponse, dated 2 Oct to 17 Nov, so the leak is still open."
   },
   {
    "text": "Sean issues a read-only Stripe key, and we wire the enrol service to record every sale from then on.",
    "owner": "Sean",
    "by": "Dec 12",
-   "impact": "Revenue readable every month"
+   "impact": "Revenue readable every month",
+   "why": "The only way to read the $8.99 enrolments is signing into Stripe, and that login expires and needs a code from Sean, so revenue goes unreported."
   },
   {
    "text": "Keep \u201cThe objection\u201d as the lead ad and test three new hooks on it.",
    "owner": "Marina",
    "by": "Dec 10",
-   "impact": "Cost per lead under $6"
+   "impact": "Cost per lead under $6",
+   "why": "$4.06 a lead against $7.56 for \u201cThe migraine\u201d."
   },
   {
    "text": "Shift the mix toward feed posts.",
    "owner": "Valerie",
    "by": "",
-   "impact": "Reach per post back above 110"
+   "impact": "Reach per post back above 110",
+   "why": "FEED reached 124 per post across 21 posts, REELS 97 across 33."
   },
   {
    "text": "Keep the long-form cadence, in the shape of the month\u2019s most watched upload.",
    "owner": "Marissa",
    "by": "",
-   "impact": ""
+   "impact": "",
+   "why": "\u201cMY ATTORNEY STOLE MY MORTGAGE MONEY\u201d reached furthest of anything long-form."
   }
  ],
  "team_notes": 0,
