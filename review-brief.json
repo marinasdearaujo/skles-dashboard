@@ -17,22 +17,34 @@
  "projection": 1160,
  "projection_month": "2026-12",
  "projection_verdict": "level with",
- "ask": "Drop the intent question altogether",
- "ask_status": "needs a decision from Sean",
- "ask_default": null,
- "ask_by": null,
+ "ask": "Confirm where the $8.99 enrolments are recorded, and give us a way to read them",
+ "ask_status": null,
+ "ask_default": "every report will keep showing revenue from HubSpot alone, and the $8.99 enrolments will stay invisible",
+ "ask_by": "Dec 12",
  "plan_state": "final",
  "priorities": [
   {
-   "text": "Fix the follow-up first: every new lead called within 24 hours, then the booking sequence. No change to ads until leads reach a call.",
+   "text": "Put every Fast Track lead into the email cycle: set day of cycle on create, then add the 80 already on the list, starting with the 42 who said within 3 months.",
+   "owner": "Marina",
+   "by": "Dec 3",
+   "impact": "80 leads reach the sequence, against 0 today"
+  },
+  {
+   "text": "Re-add the 11 paid leads that never reached GetResponse and fix the Meta handoff that dropped them.",
+   "owner": "Marina",
+   "by": "Dec 5",
+   "impact": "No paid lead lost at the handoff"
+  },
+  {
+   "text": "Confirm where the $8.99 enrolments are recorded and give us a way to read them.",
    "owner": "Rodney",
-   "by": "",
-   "impact": "Leads reaching a call: 0% now, 30% target"
+   "by": "Dec 12",
+   "impact": "Revenue readable without asking"
   },
   {
    "text": "Keep \u201cThe objection\u201d as the lead ad and test three new hooks on it.",
    "owner": "Marina",
-   "by": "",
+   "by": "Dec 10",
    "impact": "Cost per lead under $6"
   },
   {
@@ -42,13 +54,7 @@
    "impact": "Reach per post back above 110"
   },
   {
-   "text": "Hold the posting volume and test a new format or day instead.",
-   "owner": "Valerie",
-   "by": "",
-   "impact": ""
-  },
-  {
-   "text": "Keep the long-form cadence. More in the shape of \u201cMY ATTORNEY STOLE MY MORTGAGE MONEY | Yes, you read that right. \ud83d\udea9\u201d.",
+   "text": "Keep the long-form cadence, in the shape of the month\u2019s most watched upload.",
    "owner": "Marissa",
    "by": "",
    "impact": ""
@@ -57,7 +63,7 @@
  "team_notes": 0,
  "sean_url": "https://skles.moovecreating.com/review-sean.html",
  "team_url": "https://skles.moovecreating.com/review-team.html",
- "slides": 14,
+ "slides": 15,
  "sean_slides": 8,
- "team_slides": 18
+ "team_slides": 16
 }
